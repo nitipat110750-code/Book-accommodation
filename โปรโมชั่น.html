@@ -1,0 +1,191 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>จองโรงแรมทั่วไทย</title>
+
+<style>
+body { margin: 0; font-family: 'Segoe UI', sans-serif; }
+
+/* 🔥 เมนูซ้าย */
+.menu img {
+    display: block;
+    margin-bottom: 15px; /* เว้นระยะเท่ากัน */
+    transition: 0.3s;
+    cursor: pointer;
+}
+.menu img:hover {
+    transform: translateX(8px) scale(1.05);
+}
+
+/* 🔥 การ์ดโรงแรม */
+.hotel-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    background: #fff;
+    transition: 0.3s;
+}
+.hotel-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.hotel-card img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.price { color: #ff5a5f; font-weight: bold; font-size: 18px; }
+.location { color: #888; font-size: 14px; }
+
+/* 🔥 ปุ่ม */
+.btn-detail {
+    background:#008080;
+    color:white;
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn-detail:hover {
+    transform: translateY(-4px);
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🔹 บน -->
+<table width="100%" cellpadding="10">
+<tr>
+<td width="200"><a href="ติดต่ิอเรา.html"><img src="ประหยัดเงินเบอร์ 5.png" width="160"></a>
+</td>
+<td></td>
+<td align="right"><a href="ลงทะเบียน.html"><img src="1.png" width="160"></a>
+</td>
+</tr>
+</table>
+
+<!-- 🔹 Banner -->
+<a href="ติดต่ิอเรา.html"><img src="ฺBanner แก้ไขเพิ่มเติม.png" width="100%"></a>
+
+<!-- 🔹 Layout -->
+<table width="100%" cellpadding="20">
+<tr>
+
+<!-- 🔸 เมนูซ้าย -->
+<td width="220" valign="top" bgcolor="#f9f9f9" class="menu"><a href="index.html"><img src="หน้าแรก.png" width="200"></a>
+<a href="ค้นหาที่พัก.html"><img src="หน้าแรก 2.png" width="200"></a>
+
+<a href="แนะนำ.html"><img src="4.png" width="200"></a>
+<a href="โปรโมชั่น.html"><img src="3.png" width="200"></a>
+<a href="ลงทะเบียนที่พัก.html"><img src="5.png" width="200"></a>
+<a href="การจอง.html"><img src="6.png" width="200"></a>
+
+</td>
+
+
+<!-- 🔸 เนื้อหาขวา -->
+<td valign="top">
+
+<h2 style="color:#006666; border-left:5px solid #008080; padding-left:10px;">
+🔥 โปรโมชั่นสุดคุ้ม (ภาคใต้)
+</h2>
+
+<p style="color:#666;">รวมดีลที่พักภาคใต้ ลดแรง วิวทะเล ภูเขา และรีสอร์ทสุดหรู</p>
+
+<!-- 🔥 แบนเนอร์โปร -->
+<div class="big-promo" style="background:#ffeeba; padding:20px; border-radius:10px; margin-bottom:20px;">
+<h3>🎉 ลดสูงสุด 50% เที่ยวภาคใต้</h3>
+<p>จองวันนี้ รับส่วนลดทันที พร้อมอาหารเช้าฟรี!</p>
+</div>
+
+<!-- 🔹 การ์ดโปรโมชั่น -->
+<table width="100%" cellspacing="15">
+<tr>
+
+<!-- 🔹 สงขลา -->
+<td width="50%">
+<div class="promo-card" style="background:#fff; border-radius:10px; overflow:hidden;">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500" width="100%" height="220" style="object-fit:cover;">
+<div style="padding:15px;">
+<h3>Centara Hotel Hat Yai</h3>
+<p>📍 สงขลา</p>
+<p class="price-old" style="text-decoration:line-through; color:#999;">฿2,000</p>
+<p class="price-new" style="color:#ff5a5f; font-weight:bold;">฿1,200</p>
+<a href="ลากูน แนะนำ.html">
+<button style="width:100%; padding:10px; background:#ff5a5f; color:white; border:none;">
+จองเลย
+</button>
+</a></div>
+</div>
+</td>
+
+<!-- 🔹 ภูเก็ต -->
+<td width="50%">
+<div class="promo-card" style="background:#fff; border-radius:10px; overflow:hidden;">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500" width="100%" height="220" style="object-fit:cover;">
+<div style="padding:15px;">
+<h3>Amari Phuket</h3>
+<p>📍 ภูเก็ต</p>
+<p class="price-old" style="text-decoration:line-through; color:#999;">฿5,000</p>
+<p class="price-new" style="color:#ff5a5f; font-weight:bold;">฿3,200</p>
+
+<a href="ภูเก็ต.html">
+<button style="width:100%; padding:10px; background:#ff5a5f; color:white; border:none;">
+จองเลย
+</button>
+</a>
+
+</div>
+</div>
+</td>
+
+</tr>
+
+<tr>
+
+<!-- 🔹 กระบี่ -->
+<td width="50%">
+<div class="promo-card" style="background:#fff; border-radius:10px; overflow:hidden;">
+<img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb210a1?w=500" width="100%" height="220" style="object-fit:cover;">
+<div style="padding:15px;">
+<h3>Krabi Resort</h3>
+<p>📍 กระบี่</p>
+<p class="price-old" style="text-decoration:line-through; color:#999;">฿3,500</p>
+<p class="price-new" style="color:#ff5a5f; font-weight:bold;">฿2,500</p>
+<a href="แนะนำกระบี่.html">
+<button style="width:100%; padding:10px; background:#ff5a5f; color:white; border:none;">จองเลย</button>
+</a></div>
+</div>
+</td>
+
+<!-- 🔹 สุราษฎร์ธานี -->
+<td width="50%">
+<div class="promo-card" style="background:#fff; border-radius:10px; overflow:hidden;">
+<img src="https://images.unsplash.com/photo-1502673530728-f79b4cab31b1?w=500" width="100%" height="220" style="object-fit:cover;">
+<div style="padding:15px;">
+<h3>Samui Paradise Resort</h3>
+<p>📍 สุราษฎร์ธานี</p>
+<p class="price-old" style="text-decoration:line-through; color:#999;">฿4,000</p>
+<p class="price-new" style="color:#ff5a5f; font-weight:bold;">฿3,000</p>
+
+
+<a href="สมุย แนะนำ.html">
+<button style="width:100%; padding:10px; background:#ff5a5f; color:white; border:none;">
+จองเลย
+</button>
+</a></div>
+</div>
+</td>
+
+</tr>
+</table>
+
+</td>

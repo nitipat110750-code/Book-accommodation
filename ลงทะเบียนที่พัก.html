@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ลงทะเบียนที่พัก</title>
+
+<style>
+body { margin:0; font-family: 'Segoe UI', sans-serif; }
+
+/* ปุ่ม */
+.btn-hover {
+    transition: transform 0.3s;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.btn-hover:hover {
+    transform: scale(1.05);
+}
+
+/* ฟอร์ม */
+.form-box {
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+}
+
+.form-box input, .form-box textarea, .form-box select {
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* ปุ่ม */
+.submit-btn {
+    background:#008080;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:5px;
+    cursor:pointer;
+}
+.submit-btn:hover {
+    background:#006666;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🔹 เมนูด้านบน -->
+<table width="100%" cellpadding="10">
+<tr>
+<td width="200">
+    <img src="ประหยัดเงินเบอร์ 5.png" width="160">
+</td>
+<td></td>
+<td width="170" align="right">&nbsp;</td>
+<td width="170" align="right">
+    <img src="1.png" width="160" class="btn-hover">
+</td>
+</tr>
+</table>
+
+<!-- 🔹 Banner -->
+<table width="100%">
+<tr>
+<td align="center">
+    <img src="สีเขียว สีเขียวเข้ม เรียบง่าย ทางการ โมเดิร์น ทางการ ป้ายชื่อสามเหลี่ยมตั้งโต๊ะ.png"
+    width="100%" style="max-width:2000px;">
+</td>
+</tr>
+</table>
+
+<!-- 🔹 Layout -->
+<table width="100%" cellpadding="20">
+<tr>
+
+<!-- 🔸 เมนูซ้าย -->
+<td width="220" valign="top" bgcolor="#f9f9f9"><a href="Banner.html"><img src="หน้าแรก.png" width="200" class="btn-hover"></a><br>
+  <a href="ค้นหาที่พัก.html"><img src="ค้นหา.png" width="200" class="btn-hover"></a><br>
+  <a href="แนะนำ.html"><img src="4.png" width="200" class="btn-hover"></a><br>
+  <a href="โปรโมชั่น.html"><img src="3.png" width="200" class="btn-hover"></a><br>
+  <a href="ลงทะเบียนที่พัก.html"><img src="5.png" width="200" class="btn-hover"></a><br>
+  <a href="การจอง.html"><img src="6.png" width="200" class="btn-hover"></a>
+</td>
+
+<!-- 🔸 เนื้อหาขวา -->
+<td valign="top">
+
+<h2 style="color:#006666; border-left:5px solid #008080; padding-left:10px;">
+📝 ลงทะเบียนที่พัก
+</h2>
+
+<p style="color:#666;">
+กรอกข้อมูลด้านล่างเพื่อเพิ่มที่พักของคุณเข้าสู่ระบบ
+</p>
+
+<div class="form-box">
+
+<form>
+
+<label>ชื่อที่พัก</label>
+<input type="text" placeholder="เช่น รีสอร์ทบ้านสวน">
+
+<label>จังหวัด</label>
+<select>
+<option>เลือกจังหวัด</option>
+<option>กระบี่</option>
+<option>ชุมพร</option>
+<option>ตรัง</option>
+<option>นครศรีธรรมราช</option>
+<option>นราธิวาส</option>
+<option>ปัตตานี</option>
+<option>พังงา</option>
+<option>พัทลุง</option>
+<option>ภูเก็ต</option>
+<option>ยะลา</option>
+<option>ระนอง</option>
+<option>สงขลา</option>
+<option>สตูล</option>
+<option>สุราษฎร์ธานี</option>
+</select>
+
+<label>ราคา/คืน (บาท)</label>
+<input type="number" placeholder="เช่น 1500">
+
+<label>รายละเอียดที่พัก</label>
+<textarea rows="4" placeholder="อธิบายรายละเอียดที่พัก"></textarea>
+
+<label>อัปโหลดรูปภาพ</label>
+<input type="file">
+
+<label>ชื่อผู้ติดต่อ</label>
+<input type="text" placeholder="ชื่อเจ้าของที่พัก">
+
+<label>เบอร์โทรศัพท์</label>
+<input type="text" placeholder="เช่น 0812345678">
+
+<button class="submit-btn">📩 ส่งข้อมูลลงทะเบียน</button>
+
+</form>
+
+</div>

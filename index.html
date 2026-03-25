@@ -1,0 +1,157 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>จองโรงแรมทั่วไทย</title>
+
+<style>
+body { margin: 0; font-family: 'Segoe UI', sans-serif; }
+
+/* 🔥 เมนูซ้าย */
+.menu img {
+    display: block;
+    margin-bottom: 15px; /* เว้นระยะเท่ากัน */
+    transition: 0.3s;
+    cursor: pointer;
+}
+.menu img:hover {
+    transform: translateX(8px) scale(1.05);
+}
+
+/* 🔥 การ์ดโรงแรม */
+.hotel-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    background: #fff;
+    transition: 0.3s;
+}
+.hotel-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.hotel-card img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.price { color: #ff5a5f; font-weight: bold; font-size: 18px; }
+.location { color: #888; font-size: 14px; }
+
+/* 🔥 ปุ่ม */
+.btn-detail {
+    background:#008080;
+    color:white;
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn-detail:hover {
+    transform: translateY(-4px);
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🔹 บน -->
+<table width="100%" cellpadding="10">
+<tr>
+<td width="200"><a href="ติดต่ิอเรา.html"><img src="ประหยัดเงินเบอร์ 5.png" width="160"></a>
+</td>
+<td></td>
+<td align="right"><a href="ลงทะเบียน.html"><img src="1.png" width="160"></a>
+</td>
+</tr>
+</table>
+
+<!-- 🔹 Banner -->
+<a href="ติดต่ิอเรา.html"><img src="ฺBanner แก้ไขเพิ่มเติม.png" width="100%"></a>
+
+<!-- 🔹 Layout -->
+<table width="100%" cellpadding="20">
+<tr>
+
+<!-- 🔸 เมนูซ้าย -->
+<td width="220" valign="top" bgcolor="#f9f9f9" class="menu">
+
+<img src="หน้าแรก.png" width="200">
+<a href="ค้นหาที่พัก.html"><img src="หน้าแรก 2.png" width="200"></a>
+
+<a href="แนะนำ.html"><img src="4.png" width="200"></a>
+<a href="โปรโมชั่น.html"><img src="3.png" width="200"></a>
+<a href="ลงทะเบียนที่พัก.html"><img src="5.png" width="200"></a>
+<a href="การจอง.html"><img src="6.png" width="200"></a>
+
+</td>
+
+<!-- 🔸 เนื้อหา -->
+<td valign="top">
+
+<h2 style="color:#006666; border-left:5px solid #008080; padding-left:15px;">
+🏨 ที่พักยอดนิยม (ภาคใต้)
+</h2>
+
+<p>รวมที่พักสวย ๆ ในภาคใต้ บรรยากาศดี วิวทะเล ภูเขา ครบ!</p>
+
+<table width="100%" cellspacing="15">
+<tr>
+
+<!-- 🔹 สงขลา -->
+<td width="33%">
+<div class="hotel-card">
+  <h4><img src="bimg_20170830091757.jpg" width="800" height="600" alt=""/></h4>
+  <h4>Centara Hotel Hat Yai</h4>
+<p class="location">📍 สงขลา</p>
+<p class="price">฿1,200 / คืน</p>
+
+
+<a href="หน้าแรกสงขลา.html">
+<button class="btn-detail">ดูรายละเอียด</button>
+</a></div>
+</td>
+
+<!-- 🔹 ภูเก็ต -->
+<td width="33%">
+<div class="hotel-card">
+  <h4><img src="Amari-Phuket-Ocean-Wing-Clubhouse-1-scaled.jpg" width="2560" height="1554" alt=""/></h4>
+  <h4>Amari Phuket</h4>
+<p class="location">📍 ภูเก็ต</p>
+<p class="price">฿3,200 / คืน</p>
+
+
+<a href="หน้าแรกภุเก้ต.html">
+<button class="btn-detail">ดูรายละเอียด</button>
+</a></div>
+</td>
+
+<!-- 🔹 กระบี่ -->
+<td width="33%">
+<div class="hotel-card">
+  <h4><img src="home-slide-01-1500x1000.jpg" width="1500" height="1000" alt=""/></h4>
+  <h4>Krabi Resort</h4>
+<p class="location">📍 กระบี่</p>
+<p class="price">฿2,500 / คืน</p>
+
+
+<a href="หน้าแรกกระบี่.html">
+<button class="btn-detail">ดูรายละเอียด</button>
+</a></div>
+</td>
+
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
